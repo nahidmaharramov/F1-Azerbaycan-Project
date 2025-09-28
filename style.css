@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+body {
+    width: 100%;
+    height: auto;
+
+}
+
+/* nav start */
+nav {
+    width: 100%;
+    height: 70px;
+    background: #1c1c1c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 0 50px;
+}
+
+.logo img {
+    width: 180px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.pages {
+    margin-top: 20px;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    font-family: Montserrat;
+    cursor: pointer;
+    font-size: 18px;
+
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+
+}
+a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+
+.index :hover{
+    width: 100px;
+    height: 30px;
+    border: solid 1px red;
+    background: red;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+}
+
+.f1 img {
+    width: 170px;
+    height: 110px;
+    position: absolute;
+    top: -20px;
+    left: -200px;
+    animation: f1go 5s linear infinite;
+    z-index: 10;
+}
+
+@keyframes f1go {
+    0% {
+        left: -200px;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+/* navbar end */
+
+/* main start */
+main {
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow-y: hidden;
+
+}
+
+
+
+.cards {
+    width: 300px;
+    height: 700px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 5px;
+    flex-wrap: wrap;
+
+}
+
+.card {
+    margin-bottom: 10px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.slayt {
+    width: 1100px;
+    height: 1000px;
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* main end */
+
+/* main2 start */
+
+#main2 {
+    width: 100%;
+    height: 100vh;
+    background: #f5f5f5;
+}
+
+.sponsor {
+    width: 100%;
+    height: 90px;
+    overflow: hidden;
+    background: #f2f2f2;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.sp {
+    display: flex;
+    gap: 50px;
+    animation: spgo 15s linear infinite;
+}
+
+.sp img {
+    width: 200px;
+}
+
+@keyframes spgo {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.bakulogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.yorumlar{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;        
+
+}
+
+
+.card img.rounded-circle {
+    width: 50px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+   
+}
+footer{
+    transform: translateY(-10px);
+}
+
+/* main2 end */
